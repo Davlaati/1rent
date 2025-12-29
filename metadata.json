@@ -1,0 +1,8 @@
+{
+  "name": "1RENT",
+  "description": "Premium Realtor-free rental platform for Uzbekistan. Features map search, direct owner booking, and admin management.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
